@@ -1,4 +1,4 @@
-# Graph Report - franchisemodel-landing  (2026-11-27)
+# Graph Report - franchisemodel-landing  (2026-11-28)
 
 ## Corpus Check
 - 9 files · ~5,274 words
